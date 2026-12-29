@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibesert</title>
+<meta name="description" content="Aufgaben, E-Mail, Kalender und Dateien aus IServ in einer nativen Windows-App. In Rust geschrieben, Open Source.">
+<meta property="og:title" content="Vibesert">
+<meta property="og:description" content="Tasks, e-mail, calendar and files from IServ in a native Windows app. Written in Rust, open source.">
+<meta property="og:image" content="https://henny263462.github.io/vibesert/shots/share.png">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script>
+  let saved = null;
+  try { saved = localStorage.getItem("vibesert-language"); } catch {}
+  document.documentElement.lang = saved || (navigator.language.startsWith("de") ? "de" : "en");
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="logo.svg" alt="" width="26" height="26">Vibesert</a>
+  <nav>
+    <a href="https://henny263462.github.io/vibe/"><span lang="de">Alle Apps</span><span lang="en">All apps</span></a>
+    <a href="https://github.com/Henny263462/vibesert">GitHub</a>
+    <button id="language" type="button"><span lang="de">English</span><span lang="en">Deutsch</span></button>
+  </nav>
+</header>
+
+<main>
+  <section class="start">
+    <h1><span lang="de">IServ als richtige Windows-App</span><span lang="en">IServ as a real Windows app</span></h1>
+    <p>
+      <span lang="de">Vibesert zeigt dir Aufgaben, E-Mails, Termine und Dateien deiner Schule, ohne dass du jedes Mal die Website öffnest. Eine native App in Rust, der Quellcode ist offen.</span>
+      <span lang="en">Vibesert shows you the tasks, e-mails, events and files of your school without opening the website every time. A native app in Rust, and the source is open.</span>
+    </p>
+    <div class="go">
+      <a class="button" href="https://github.com/Henny263462/vibesert/releases/latest/download/Vibesert-Setup.exe"><span lang="de">Für Windows laden</span><span lang="en">Download for Windows</span></a>
+      <a class="calm" href="https://github.com/Henny263462/vibesert"><span lang="de">Quellcode ansehen</span><span lang="en">View the source</span></a>
+      <p class="hint">
+        <span lang="de">Für Windows 10 und 11. Es gibt auch eine <a href="https://github.com/Henny263462/vibesert/releases/latest/download/Vibesert.exe">portable Version</a> ohne Installation. Beim ersten Start kann Windows warnen, weil die Datei nicht signiert ist. Vibesert ist noch jung: Klappt an deiner Schule etwas nicht, <a href="https://github.com/Henny263462/vibesert/issues">melde es</a>.</span>
+        <span lang="en">For Windows 10 and 11. There is also a <a href="https://github.com/Henny263462/vibesert/releases/latest/download/Vibesert.exe">portable version</a> without installation. Windows may warn on the first start because the file is not signed. Vibesert is still young: if something fails at your school, <a href="https://github.com/Henny263462/vibesert/issues">report it</a>.</span>
+      </p>
+    </div>
+    <picture>
+      <source srcset="shots/start-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/start-light.webp" width="1424" height="745" alt="Die Startseite mit Aufgaben, E-Mails, Terminen und News">
+    </picture>
+  </section>
+
+  <section class="part">
+    <div>
+      <h2><span lang="de">E-Mails lesen und schreiben</span><span lang="en">Read and write e-mails</span></h2>
+      <p>
+        <span lang="de">Lies, beantworte und sortiere deine Schulmails. Anhänge lädst du mit einem Klick, und beim Schreiben schlägt Vibesert dir Leute aus deiner Schule vor.</span>
+        <span lang="en">Read, answer and sort your school e-mails. Load attachments with one click, and while you write, Vibesert suggests people from your school.</span>
+      </p>
+    </div>
+    <picture>
+      <source srcset="shots/mail-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/mail-light.webp" width="1424" height="745" loading="lazy" alt="Eine E-Mail mit Anhängen neben dem Posteingang">
+    </picture>
+  </section>
+
+  <section class="part">
+    <div>
+      <h2><span lang="de">Aufgaben im Blick</span><span lang="en">Keep an eye on tasks</span></h2>
+      <p>
+        <span lang="de">Du siehst sofort, was wann fällig ist, liest die Aufgabe und lädst die Arbeitsblätter dazu.</span>
+        <span lang="en">See at once what is due when, read the task and load its worksheets.</span>
+      </p>
+      <p>
+        <span lang="de">Zum Abgeben öffnet sich vorerst noch dein Browser.</span>
+        <span lang="en">Handing in still opens your browser for now.</span>
+      </p>
+    </div>
+    <picture>
+      <source srcset="shots/tasks-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/tasks-light.webp" width="1424" height="745" loading="lazy" alt="Eine Aufgabe mit Abgabetermin und Arbeitsblatt">
+    </picture>
+  </section>
+
+  <section class="part">
+    <div>
+      <h2><span lang="de">In deiner Farbe</span><span lang="en">In your colour</span></h2>
+      <p>
+        <span lang="de">Such dir eine von zehn Akzentfarben und einen Hintergrund aus, hell oder dunkel.</span>
+        <span lang="en">Pick one of ten accent colours and a background, light or dark.</span>
+      </p>
+    </div>
+    <picture>
+      <source srcset="shots/color-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="shot" src="shots/color-light.webp" width="1424" height="745" loading="lazy" alt="Die Startseite in einer anderen Farbe">
+    </picture>
+  </section>
+
+  <section class="part even">
+    <div>
+      <h2><span lang="de">Kalender, Dateien und News</span><span lang="en">Calendar, files and news</span></h2>
+      <p>
+        <span lang="de">Der Kalender zeigt den ganzen Monat. In deinen Dateien und Gruppenordnern lädst du hoch und runter, und Benachrichtigungen siehst du oben in der Leiste.</span>
+        <span lang="en">The calendar shows the whole month. Upload and download in your files and group folders, and see notifications in the bar at the top.</span>
+      </p>
+      <p>
+        <span lang="de">Die übrigen Module deiner Schule stehen auch in der Seitenleiste und öffnen sich im Browser.</span>
+        <span lang="en">The other modules of your school are in the sidebar too and open in your browser.</span>
+      </p>
+    </div>
+    <div>
+      <h2><span lang="de">Dein Passwort bleibt bei dir</span><span lang="en">Your password stays with you</span></h2>
+      <p>
+        <span lang="de">Es geht nur an den Server deiner Schule. Bleibst du angemeldet, speichert Windows es verschlüsselt auf deinem Computer. Die Anmeldung mit einem zweiten Faktor geht auch.</span>
+        <span lang="en">It goes only to the server of your school. If you stay signed in, Windows keeps it encrypted on your computer. Signing in with a second factor works too.</span>
+      </p>
+      <p>
+        <span lang="de">Updates lädt Vibesert von GitHub. Du entscheidest zwischen fertigen Versionen und dem Dev-Kanal mit jeder neuen Änderung.</span>
+        <span lang="en">Vibesert loads updates from GitHub. You decide between finished versions and the dev channel with every new change.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="part" id="build">
+    <div>
+      <h2><span lang="de">Selbst bauen</span><span lang="en">Build it yourself</span></h2>
+      <p>
+        <span lang="de">Dafür brauchst du Windows 10 oder 11, Git, <a href="https://rustup.rs">Rust</a> und die C++-Werkzeuge von Visual Studio.</span>
+        <span lang="en">For that you need Windows 10 or 11, Git, <a href="https://rustup.rs">Rust</a> and the C++ build tools of Visual Studio.</span>
+      </p>
+    </div>
+    <pre><code>git clone https://github.com/Henny263462/vibesert
+cd vibesert
+cargo build --release
+.\target\release\vibesert.exe</code></pre>
+  </section>
+</main>
+
+<footer>
+  <p>
+    <span lang="de">Vibesert ist ein unabhängiges Projekt und gehört nicht zur IServ GmbH. Die Oberfläche gibt es auf Deutsch und Englisch. Lizenz: <a href="https://github.com/Henny263462/vibesert/blob/main/LICENSE">AGPL-3.0</a>.</span>
+    <span lang="en">Vibesert is an independent project and not affiliated with IServ GmbH. The interface speaks English and German. License: <a href="https://github.com/Henny263462/vibesert/blob/main/LICENSE">AGPL-3.0</a>.</span>
+  </p>
+</footer>
+<script>
+  document.getElementById("language").addEventListener("click", () => {
+    const next = document.documentElement.lang === "de" ? "en" : "de";
+    document.documentElement.lang = next;
+    try { localStorage.setItem("vibesert-language", next); } catch {}
+  });
+</script>
+</body>
+</html>

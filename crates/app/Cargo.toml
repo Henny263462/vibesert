@@ -1,0 +1,25 @@
+[package]
+name = "vibesert"
+version.workspace = true
+license.workspace = true
+edition = "2024"
+
+[features]
+drive = ["gpui/test-support", "gpui_platform/test-support", "vibesert-core/fake"]
+
+[dependencies]
+anyhow = "1"
+dirs = "6"
+futures = "0.3"
+gpui = "0.3"
+gpui-component = { version = "1.2", default-features = false, features = ["gpui-pre"] }
+gpui_platform = "0.3"
+jiff = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+vibesert-core = { path = "../core" }
+vibesert-lang = { path = "../lang" }
+vibesert-update = { path = "../update" }
+
+[build-dependencies]
+winresource = "0.1"
