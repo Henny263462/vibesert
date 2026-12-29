@@ -61,7 +61,8 @@ impl Main {
             .when(row.on, |line| line.child(icon("check", 14., c.accent)))
             .on_click(cx.listener(move |main, _, window, cx| {
                 main.menu = None;
-                act(window, cx);
+                let act = act.clone();
+                window.defer(cx, move |window, cx| act(window, cx));
                 cx.notify();
             }))
     }
@@ -109,7 +110,7 @@ impl Main {
 
     pub(super) fn agree(&mut self, window: &mut Window, cx: &mut Context<Self>) {
         if let Some(question) = self.question.take() {
-            (question.act)(window, cx);
+            window.defer(cx, move |window, cx| (question.act)(window, cx));
         }
         cx.notify();
     }

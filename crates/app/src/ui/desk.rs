@@ -64,7 +64,9 @@ impl Main {
 
     pub fn shut_desk(&mut self, cx: &mut Context<Self>) {
         if let Some(handle) = self.desk.take().and_then(|desk| desk.window) {
-            let _ = handle.update(cx, |_, window, _| window.remove_window());
+            cx.defer(move |cx| {
+                let _ = handle.update(cx, |_, window, _| window.remove_window());
+            });
         }
     }
 }
