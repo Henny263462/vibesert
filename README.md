@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/logo.svg" width="96" alt="Vibesert"></p>
 <h1 align="center">Vibesert</h1>
 <p align="center">A native IServ app for Windows.</p>
-<p align="center"><a href="https://github.com/Henny263462/vibesert/releases/latest/download/Vibesert-Setup.exe">Download for Windows</a> · <a href="https://henny263462.github.io/vibesert/">Website</a> · <a href="https://henny263462.github.io/vibe/">All Vibe apps</a></p>
+<p align="center"><a href="https://github.com/henny-apps/vibesert/releases/latest/download/Vibesert-Setup.exe">Download for Windows</a> · <a href="https://henny-apps.github.io/vibesert/">Website</a> · <a href="https://henny-apps.github.io/vibe/">All Vibe apps</a></p>
 
 ![The start page with tasks, e-mail, calendar and news](docs/shots/start-light.webp)
 
@@ -14,12 +14,12 @@ The interface speaks English and German.
 
 For Windows 10 and 11, 64-bit:
 
-- [Vibesert-Setup.exe](https://github.com/Henny263462/vibesert/releases/latest/download/Vibesert-Setup.exe) installs it for your account, without administrator rights. You can remove it in the Windows settings.
-- [Vibesert.exe](https://github.com/Henny263462/vibesert/releases/latest/download/Vibesert.exe) is the portable version: one file that runs from anywhere.
+- [Vibesert-Setup.exe](https://github.com/henny-apps/vibesert/releases/latest/download/Vibesert-Setup.exe) installs it for your account, without administrator rights. You can remove it in the Windows settings.
+- [Vibesert.exe](https://github.com/henny-apps/vibesert/releases/latest/download/Vibesert.exe) is the portable version: one file that runs from anywhere.
 
 The files are not signed, so Windows may warn you on the first start. Choose "More info" and then "Run anyway" if you trust them, or [build it yourself](#build).
 
-Vibesert is still young, and every school sets up IServ a little differently. If something does not work at yours, please [open an issue](https://github.com/Henny263462/vibesert/issues), without passwords or names.
+Vibesert is still young, and every school sets up IServ a little differently. If something does not work at yours, please [open an issue](https://github.com/henny-apps/vibesert/issues), without passwords or names.
 
 ### Updates
 
@@ -29,7 +29,7 @@ Under Settings, Updates you can turn this off or change the channel:
 | Channel | What you get |
 | --- | --- |
 | Release | Finished versions |
-| Dev | A new build after every change to the program. It may have bugs. Also under [Releases](https://github.com/Henny263462/vibesert/releases) |
+| Dev | A new build after every change to the program. It may have bugs. Also under [Releases](https://github.com/henny-apps/vibesert/releases) |
 
 If you go back from Dev to Release, you keep your build until a newer release is out.
 The check asks GitHub for the list of versions and sends nothing about you or your school. A program you built yourself does not update.
